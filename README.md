@@ -274,17 +274,12 @@ Then open the application using **Expo Go** or an available emulator.
 
 ## 👩‍💻 My Contributions
 
-This repository represents my independent working copy of the team project.
-
-My contributions include work across the **Volunteer module**, including:
-
-* Volunteer dashboard development
-* Volunteer backend APIs
-* Task management workflows
-* Pickup and tracking functionality
-* Integration with the backend and database
-* Map and location integration
-* UI improvements and debugging
+* **Authentication & Onboarding:** Implemented the Login, Signup, Splash Screen, and Role Selection flows.
+* **Cross-Role Dashboard Integration:** Integrated the Donor, NGO, and Volunteer dashboards to work together with synchronized data and updated donation statuses across roles.
+* **Cloudinary Integration:** Integrated Cloudinary for food donation image uploads in the Donor module.
+* **Maps & Location:** Implemented map functionality in the NGO module and improved location-based interactions.
+* **Empty-State Handling:** Designed and implemented meaningful empty states across Donor, NGO, and Volunteer screens, replacing blank screens with informative user feedback when no data or active tasks are available.
+* **UI & Functional Improvements:** Made UI and functional improvements across multiple screens to improve consistency and user experience.
 
 ---
 
